@@ -27,3 +27,7 @@ To analyze sales performance, identify trends, and generate meaningful business 
 Conclusion
 
 This project demonstrates how Excel can be used to analyze grocery sales data and create an interactive dashboard. It provides valuable insights into sales, profit, and business trends to support data-driven decisions.
+
+## Dashboard Preview
+
+![Supermart Dashboard](SCREENSHOT OF SUPERMART DASHBOARD.png)
